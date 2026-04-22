@@ -5,7 +5,7 @@
 # Auth: requires active gcloud user login (run: gcloud auth login)
 # =============================================================================
 
-PROJECT_ID="gcp-cg-ai-coe"
+PROJECT_ID="<YOUR_PROJECT_ID>"
 BQ_API="https://bigquery.googleapis.com/bigquery/v2/projects/${PROJECT_ID}/queries"
 
 # =============================================================================

@@ -11,9 +11,9 @@ set -e  # Exit on any error
 # =============================================================================
 # CONFIGURATION — update these before running
 # =============================================================================
-PROJECT_ID="gcp-cg-ai-coe"
+PROJECT_ID="<YOUR_PROJECT_ID>"
 REGION="us-central1"
-BUCKET_NAME="gcp-cg-ai-coe-csv-demo"
+BUCKET_NAME="${PROJECT_ID}-csv-demo"
 DATASET_NAME="csv_demo"
 TABLE_NAME="employees"
 

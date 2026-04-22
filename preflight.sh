@@ -4,7 +4,7 @@
 # Verifies all prerequisites without creating any GCP resources.
 # =============================================================================
 
-PROJECT_ID="gcp-cg-ai-coe"   # keep in sync with setup.sh
+PROJECT_ID="<YOUR_PROJECT_ID>"   # keep in sync with setup.sh
 
 PASS=0
 FAIL=0

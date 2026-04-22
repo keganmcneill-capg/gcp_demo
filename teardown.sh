@@ -5,8 +5,8 @@
 # Run after each demo to reset for the next run.
 # =============================================================================
 
-PROJECT_ID="gcp-cg-ai-coe"
-BUCKET_NAME="gcp-cg-ai-coe-csv-demo"
+PROJECT_ID="<YOUR_PROJECT_ID>"
+BUCKET_NAME="${PROJECT_ID}-csv-demo"
 DATASET_NAME="csv_demo"
 
 echo ""
